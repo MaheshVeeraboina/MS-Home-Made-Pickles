@@ -5,64 +5,100 @@ import WhatsAppIcon from './WhatsAppIcon';
 
 const PHONE = '919704942983';
 
-const categories = ['All', 'Signature', 'Seasonal'];
+const categories = ['All', 'Non-Veg', 'Veg'];
 
 const products = [
   {
     id: 1,
+    name: 'Special Chicken Pickle',
+    category: 'Non-Veg',
+    price: '450',
+    weight: '500g',
+    description: 'Tender chicken pieces fried to perfection and marinated in our secret spicy masala. No preservatives.',
+    image: '/images/products/chicken.png',
+    tag: 'Best Seller',
+    isNonVeg: true,
+  },
+  {
+    id: 2,
+    name: 'Premium Mutton Pickle',
+    category: 'Non-Veg',
+    price: '650',
+    weight: '500g',
+    description: 'Juicy boneless mutton chunks in a rich, traditional spice blend. A true royalty among pickles.',
+    image: '/images/products/mutton.png',
+    tag: 'Must Try',
+    isNonVeg: true,
+  },
+  {
+    id: 3,
+    name: 'Spicy Prawns Pickle',
+    category: 'Non-Veg',
+    price: '550',
+    weight: '500g',
+    description: 'Fresh prawns tossed in zesty spices. Perfectly balanced heat and tanginess.',
+    image: '/images/products/prawns.png',
+    isNonVeg: true,
+  },
+  {
+    id: 4,
     name: 'Special Mango Avakaya',
-    category: 'Signature',
+    category: 'Veg',
     price: '250',
     weight: '500g',
     description: 'The king of pickles. Authentic Andhra style with hand-cut mangoes and sun-dried mustard spices.',
     image: '/images/products/avakaya.png',
-    tag: 'Best Seller',
+    isNonVeg: false,
   },
   {
-    id: 2,
+    id: 5,
     name: 'Spicy Gongura Pickle',
-    category: 'Signature',
+    category: 'Veg',
     price: '200',
     weight: '500g',
     description: 'Tangy sorrel leaves blended with roasted spices. A traditional delicacy that tastes like home.',
     image: '/images/products/gongura.png',
-    tag: 'Must Try',
+    isNonVeg: false,
   },
   {
-    id: 3,
+    id: 6,
     name: 'Handmade Garlic Pickle',
-    category: 'Signature',
+    category: 'Veg',
     price: '220',
     weight: '500g',
     description: 'Perfectly cured garlic cloves in a spicy, aromatic gravy. Great for immunity and taste.',
     image: '/images/products/garlic.png',
+    isNonVeg: false,
   },
   {
-    id: 4,
+    id: 7,
     name: 'Fresh Tomato Pickle',
-    category: 'Seasonal',
+    category: 'Veg',
     price: '180',
     weight: '500g',
     description: 'Sun-ripened tomatoes slow-cooked into a rich, tangy concentrate with fresh chilies.',
     image: '/images/products/tomato.png',
+    isNonVeg: false,
   },
   {
-    id: 5,
+    id: 8,
     name: 'Zesty Ginger Pickle',
-    category: 'Signature',
+    category: 'Veg',
     price: '220',
     weight: '500g',
     description: 'Fresh ginger blended with traditional spices. Perfectly balanced sweetness and heat.',
     image: '/images/products/ginger.png',
+    isNonVeg: false,
   },
   {
-    id: 6,
+    id: 9,
     name: 'Mixed Vegetable Pickle',
-    category: 'Seasonal',
+    category: 'Veg',
     price: '190',
     weight: '500g',
     description: 'A vibrant medley of seasonal vegetables preserved in our signature spice blend.',
     image: '/images/products/mixed.png',
+    isNonVeg: false,
   },
 ];
 
@@ -83,7 +119,7 @@ export default function Products() {
             whileInView={{ opacity: 1, y: 0 }}
             className="text-[#8B1A1A] font-bold tracking-widest uppercase text-sm mb-3"
           >
-            Our Collection
+            Our Full Menu
           </motion.p>
           <motion.h2 
             initial={{ opacity: 0, y: 10 }}
@@ -143,6 +179,10 @@ export default function Products() {
                       </span>
                     </div>
                   )}
+                  {/* Non-Veg / Veg Badge */}
+                  <div className={`absolute top-4 right-4 w-6 h-6 border-2 flex items-center justify-center rounded-sm bg-white/80 ${product.isNonVeg ? 'border-red-600' : 'border-green-600'}`}>
+                    <div className={`w-2.5 h-2.5 rounded-full ${product.isNonVeg ? 'bg-red-600' : 'bg-green-600'}`} />
+                  </div>
                 </div>
 
                 {/* Content */}
@@ -183,7 +223,7 @@ export default function Products() {
           </AnimatePresence>
         </div>
 
-        {/* Quality Banner */}
+        {/* Custom Order Banner */}
         <motion.div 
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -195,12 +235,12 @@ export default function Products() {
             backgroundImage: `url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23F4A700' fill-opacity='1'%3E%3Ccircle cx='3' cy='3' r='1.5'/%3E%3C/g%3E%3C/svg%3E")`,
           }} />
           
-          <h3 className="font-serif text-3xl md:text-4xl font-bold mb-6 relative z-10">Looking for Non-Veg Pickles?</h3>
+          <h3 className="font-serif text-3xl md:text-4xl font-bold mb-6 relative z-10">Don't see your favorite?</h3>
           <p className="text-white/80 text-lg mb-8 max-w-2xl mx-auto relative z-10">
-            We specialize in authentic Chicken, Mutton, and Prawns pickles prepared on order. Send us a message for the full non-veg menu.
+            We specialize in custom orders and bulk party requests. Whether it's a specific non-veg dish or a unique seasonal veg pickle, just let us know!
           </p>
           <a
-            href={`https://wa.me/${PHONE}?text=Hi!%20I%20want%20to%20know%20more%20about%20your%20non-veg%20pickle%20menu.`}
+            href={`https://wa.me/${PHONE}?text=Hi!%20I%20want%20to%20place%20a%20custom%20pickle%20order.`}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-[#F4A700] text-[#1C1C1C] px-10 py-4 rounded-2xl font-bold transition-all duration-300 hover:shadow-xl hover:shadow-[#F4A700]/30 hover:scale-105 active:scale-95 relative z-10"
