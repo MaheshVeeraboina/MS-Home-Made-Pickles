@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8F0"/>
+      <stop offset="100%" stop-color="#FDF0E0"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E8A020"/>
+      <stop offset="100%" stop-color="#C88010"/>
+    </linearGradient>
+    <radialGradient id="mango1" cx="40%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="60%" stop-color="#E8940A"/>
+      <stop offset="100%" stop-color="#C87000"/>
+    </radialGradient>
+    <radialGradient id="mango2" cx="40%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#FFCE30"/>
+      <stop offset="60%" stop-color="#E09408"/>
+      <stop offset="100%" stop-color="#B86800"/>
+    </radialGradient>
+    <radialGradient id="mango3" cx="40%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#FFE040"/>
+      <stop offset="60%" stop-color="#E89A10"/>
+      <stop offset="100%" stop-color="#C07000"/>
+    </radialGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <!-- Subtle texture -->
+  <circle cx="50" cy="50" r="80" fill="#F4A700" opacity="0.06"/>
+  <circle cx="550" cy="400" r="100" fill="#8B1A1A" opacity="0.04"/>
+
+  <!-- Clay pot / bowl -->
+  <ellipse cx="300" cy="340" rx="200" ry="60" fill="#B87050" opacity="0.3"/>
+  <ellipse cx="300" cy="300" rx="200" ry="70" fill="#C88060"/>
+  <ellipse cx="300" cy="300" rx="200" ry="70" fill="none" stroke="#A06040" stroke-width="3"/>
+
+  <!-- Oil layer -->
+  <ellipse cx="300" cy="280" rx="185" ry="58" fill="url(#oil)" opacity="0.7"/>
+  <!-- Oil highlights -->
+  <ellipse cx="250" cy="265" rx="60" ry="15" fill="white" opacity="0.15"/>
+
+  <!-- Mango chunks - avocado-like mango pieces -->
+  <ellipse cx="220" cy="270" rx="45" ry="30" fill="url(#mango1)" transform="rotate(-20 220 270)"/>
+  <ellipse cx="310" cy="260" rx="40" ry="28" fill="url(#mango2)" transform="rotate(15 310 260)"/>
+  <ellipse cx="380" cy="275" rx="42" ry="29" fill="url(#mango3)" transform="rotate(-10 380 275)"/>
+  <ellipse cx="260" cy="295" rx="35" ry="24" fill="url(#mango1)" transform="rotate(5 260 295)"/>
+  <ellipse cx="350" cy="295" rx="38" ry="25" fill="url(#mango2)" transform="rotate(-15 350 295)"/>
+
+  <!-- Red chili pieces floating -->
+  <path d="M180 260 Q195 250 210 260 Q195 265 180 260" fill="#CC2200" opacity="0.9"/>
+  <path d="M400 250 Q415 240 430 250 Q415 256 400 250" fill="#DD3311" opacity="0.85"/>
+  <path d="M290 240 Q305 230 320 240 Q305 246 290 240" fill="#CC2200" opacity="0.9"/>
+
+  <!-- Mustard seeds -->
+  <circle cx="200" cy="250" r="4" fill="#E8D820" opacity="0.8"/>
+  <circle cx="340" cy="245" r="4" fill="#E8D820" opacity="0.8"/>
+  <circle cx="410" cy="265" r="3.5" fill="#E8D820" opacity="0.8"/>
+  <circle cx="240" cy="285" r="3" fill="#E8D820" opacity="0.7"/>
+  <circle cx="380" cy="250" r="3" fill="#E8D820" opacity="0.7"/>
+
+  <!-- Curry leaf pieces -->
+  <ellipse cx="230" cy="248" rx="8" ry="5" fill="#2D5016" opacity="0.7" transform="rotate(-30 230 248)"/>
+  <ellipse cx="370" cy="240" rx="7" ry="4.5" fill="#3D6020" opacity="0.7" transform="rotate(20 370 240)"/>
+
+  <!-- Spices specks -->
+  <circle cx="270" cy="258" r="2" fill="#8B4513" opacity="0.5"/>
+  <circle cx="320" cy="248" r="2" fill="#8B4513" opacity="0.5"/>
+  <circle cx="255" cy="275" r="1.5" fill="#8B4513" opacity="0.4"/>
+  <circle cx="395" cy="280" r="1.5" fill="#8B4513" opacity="0.4"/>
+  <circle cx="185" cy="265" r="2" fill="#F4A700" opacity="0.3"/>
+  <circle cx="425" cy="255" r="2" fill="#F4A700" opacity="0.3"/>
+
+  <!-- Label -->
+  <rect x="185" y="370" rx="8" width="230" height="50" fill="white" opacity="0.9"/>
+  <text x="300" y="390" font-family="serif" font-size="13" font-weight="bold" fill="#8B1A1A" text-anchor="middle">AVAKAYA</text>
+  <text x="300" y="408" font-family="sans-serif" font-size="10" fill="#5C4A2A" text-anchor="middle">Raw Mango Pickle</text>
+</svg>

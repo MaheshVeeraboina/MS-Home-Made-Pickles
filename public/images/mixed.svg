@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFBF0"/>
+      <stop offset="100%" stop-color="#FFF5E0"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C89020"/>
+      <stop offset="100%" stop-color="#A87010"/>
+    </linearGradient>
+    <radialGradient id="carrot" cx="40%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#FF8020"/>
+      <stop offset="100%" stop-color="#D86010"/>
+    </radialGradient>
+    <linearGradient id="beans" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D7020"/>
+      <stop offset="100%" stop-color="#1A5010"/>
+    </linearGradient>
+    <radialGradient id="mango" cx="40%" cy="35%" r="50%">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="100%" stop-color="#C87000"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="50" cy="50" r="80" fill="#F4A700" opacity="0.06"/>
+  <circle cx="550" cy="400" r="100" fill="#2D5016" opacity="0.05"/>
+
+  <!-- Bowl -->
+  <ellipse cx="300" cy="340" rx="200" ry="60" fill="#B87050" opacity="0.3"/>
+  <ellipse cx="300" cy="300" rx="200" ry="70" fill="#C08860"/>
+  <ellipse cx="300" cy="300" rx="200" ry="70" fill="none" stroke="#A06040" stroke-width="3"/>
+
+  <!-- Golden oil -->
+  <ellipse cx="300" cy="278" rx="185" ry="55" fill="url(#oil)" opacity="0.8"/>
+  <ellipse cx="235" cy="265" rx="50" ry="12" fill="white" opacity="0.12"/>
+
+  <!-- Carrot pieces - orange -->
+  <rect x="175" y="265" width="40" height="14" rx="7" fill="url(#carrot)" transform="rotate(-20 195 272)"/>
+  <rect x="235" y="252" width="38" height="13" rx="6.5" fill="#E87018" transform="rotate(8 254 258)"/>
+  <rect x="310" y="255" width="40" height="14" rx="7" fill="url(#carrot)" transform="rotate(-12 330 262)"/>
+  <rect x="375" y="265" width="36" height="13" rx="6.5" fill="#E07015" transform="rotate(20 393 271)"/>
+
+  <!-- Green beans -->
+  <rect x="200" y="280" width="55" height="10" rx="5" fill="url(#beans)" transform="rotate(-25 228 285)"/>
+  <rect x="280" y="275" width="50" height="10" rx="5" fill="#2A6818" transform="rotate(5 305 280)"/>
+  <rect x="350" y="280" width="52" height="10" rx="5" fill="url(#beans)" transform="rotate(-18 376 285)"/>
+
+  <!-- Mango pieces - golden -->
+  <ellipse cx="260" cy="288" rx="22" ry="16" fill="url(#mango)" transform="rotate(-5 260 288)"/>
+  <ellipse cx="340" cy="290" rx="20" ry="15" fill="#E09408" transform="rotate(10 340 290)"/>
+
+  <!-- Cauliflower - off-white -->
+  <ellipse cx="215" cy="295" rx="20" ry="14" fill="#E8E0C0" transform="rotate(-15 215 295)"/>
+  <ellipse cx="390" cy="295" rx="18" ry="13" fill="#E0D8B8" transform="rotate(20 390 295)"/>
+
+  <!-- Green chilies -->
+  <path d="M180 255 Q190 248 200 255 Q190 260 180 255" fill="#1A8010" opacity="0.85"/>
+  <path d="M400 250 Q410 243 420 250 Q410 256 400 250" fill="#1A8010" opacity="0.85"/>
+  <path d="M290 245 Q300 238 310 245 Q300 251 290 245" fill="#208818" opacity="0.9"/>
+
+  <!-- Curry leaves -->
+  <ellipse cx="195" cy="250" rx="9" ry="5.5" fill="#2D5016" opacity="0.8" transform="rotate(-30 195 250)"/>
+  <ellipse cx="405" cy="248" rx="9" ry="5.5" fill="#3D6020" opacity="0.8" transform="rotate(25 405 248)"/>
+
+  <!-- Mustard seeds -->
+  <circle cx="210" cy="275" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="275" cy="270" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="350" cy="275" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="230" cy="300" r="3" fill="#E8D820" opacity="0.8"/>
+  <circle cx="315" cy="300" r="3" fill="#E8D820" opacity="0.8"/>
+  <circle cx="370" cy="298" r="3" fill="#E8D820" opacity="0.8"/>
+
+  <!-- Spice specks -->
+  <circle cx="245" cy="265" r="2" fill="#8B4513" opacity="0.4"/>
+  <circle cx="320" cy="262" r="2" fill="#8B4513" opacity="0.4"/>
+  <circle cx="385" cy="270" r="2" fill="#8B4513" opacity="0.4"/>
+
+  <!-- Label -->
+  <rect x="185" y="370" rx="8" width="230" height="50" fill="white" opacity="0.9"/>
+  <text x="300" y="390" font-family="serif" font-size="13" font-weight="bold" fill="#8B1A1A" text-anchor="middle">MIXED VEG</text>
+  <text x="300" y="408" font-family="sans-serif" font-size="10" fill="#5C4A2A" text-anchor="middle">Seasonal Vegetable Pachadi</text>
+</svg>

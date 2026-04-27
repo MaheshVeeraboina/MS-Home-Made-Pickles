@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF5F0"/>
+      <stop offset="100%" stop-color="#FFE8E0"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C82020"/>
+      <stop offset="100%" stop-color="#A01010"/>
+    </linearGradient>
+    <radialGradient id="tomato" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#FF6040"/>
+      <stop offset="50%" stop-color="#CC2818"/>
+      <stop offset="100%" stop-color="#A01808"/>
+    </radialGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="50" cy="50" r="80" fill="#CC2200" opacity="0.06"/>
+  <circle cx="550" cy="400" r="100" fill="#8B1A1A" opacity="0.04"/>
+
+  <!-- Bowl -->
+  <ellipse cx="300" cy="340" rx="200" ry="60" fill="#B87050" opacity="0.3"/>
+  <ellipse cx="300" cy="300" rx="200" ry="70" fill="#C08060"/>
+  <ellipse cx="300" cy="300" rx="200" ry="70" fill="none" stroke="#A06040" stroke-width="3"/>
+
+  <!-- Deep red oil -->
+  <ellipse cx="300" cy="278" rx="185" ry="55" fill="url(#oil)" opacity="0.85"/>
+  <ellipse cx="235" cy="265" rx="55" ry="13" fill="white" opacity="0.1"/>
+
+  <!-- Tomato pieces - reddish chunks -->
+  <ellipse cx="200" cy="268" rx="35" ry="25" fill="url(#tomato)" transform="rotate(-15 200 268)"/>
+  <ellipse cx="270" cy="255" rx="32" ry="23" fill="#CC3820" transform="rotate(10 270 255)"/>
+  <ellipse cx="340" cy="258" rx="34" ry="24" fill="url(#tomato)" transform="rotate(-8 340 258)"/>
+  <ellipse cx="400" cy="270" rx="30" ry="22" fill="#CC3020" transform="rotate(18 400 270)"/>
+  <ellipse cx="235" cy="292" rx="28" ry="20" fill="url(#tomato)" transform="rotate(-20 235 292)"/>
+  <ellipse cx="310" cy="290" rx="30" ry="21" fill="#CC3820" transform="rotate(5 310 290)"/>
+  <ellipse cx="375" cy="292" rx="28" ry="20" fill="url(#tomato)" transform="rotate(-12 375 292)"/>
+
+  <!-- Curry leaves -->
+  <ellipse cx="185" cy="255" rx="10" ry="6" fill="#2D5016" opacity="0.8" transform="rotate(-30 185 255)"/>
+  <ellipse cx="415" cy="250" rx="10" ry="6" fill="#3D6020" opacity="0.8" transform="rotate(25 415 250)"/>
+  <ellipse cx="255" cy="245" rx="9" ry="5.5" fill="#2D5016" opacity="0.75" transform="rotate(-15 255 245)"/>
+
+  <!-- Red chilies -->
+  <path d="M220 248 Q232 240 244 248 Q232 254 220 248" fill="#DD1100" opacity="0.9"/>
+  <path d="M370 245 Q382 237 394 245 Q382 251 370 245" fill="#CC0000" opacity="0.9"/>
+  <path d="M295 240 Q305 233 315 240 Q305 246 295 240" fill="#DD1100" opacity="0.85"/>
+
+  <!-- Mustard seeds -->
+  <circle cx="205" cy="275" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="285" cy="270" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="355" cy="278" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="245" cy="300" r="3" fill="#E8D820" opacity="0.8"/>
+  <circle cx="330" cy="298" r="3" fill="#E8D820" opacity="0.8"/>
+
+  <!-- Spice specks -->
+  <circle cx="180" cy="265" r="2" fill="#8B4513" opacity="0.4"/>
+  <circle cx="320" cy="258" r="2" fill="#8B4513" opacity="0.4"/>
+  <circle cx="390" cy="275" r="2" fill="#8B4513" opacity="0.4"/>
+  <circle cx="270" cy="280" r="1.5" fill="#F4A700" opacity="0.3"/>
+
+  <!-- Label -->
+  <rect x="185" y="370" rx="8" width="230" height="50" fill="white" opacity="0.9"/>
+  <text x="300" y="390" font-family="serif" font-size="13" font-weight="bold" fill="#8B1A1A" text-anchor="middle">TOMATO</text>
+  <text x="300" y="408" font-family="sans-serif" font-size="10" fill="#5C4A2A" text-anchor="middle">Tomato Pachadi</text>
+</svg>

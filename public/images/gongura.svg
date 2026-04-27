@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F0FFF0"/>
+      <stop offset="100%" stop-color="#E8F5E0"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3A7020"/>
+      <stop offset="100%" stop-color="#2A5016"/>
+    </linearGradient>
+    <linearGradient id="gongura" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#228822"/>
+      <stop offset="50%" stop-color="#1A6618"/>
+      <stop offset="100%" stop-color="#145010"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="50" cy="50" r="80" fill="#2D5016" opacity="0.06"/>
+  <circle cx="550" cy="400" r="100" fill="#8B1A1A" opacity="0.04"/>
+
+  <!-- Bowl -->
+  <ellipse cx="300" cy="340" rx="200" ry="60" fill="#A07050" opacity="0.3"/>
+  <ellipse cx="300" cy="300" rx="200" ry="70" fill="#B88860"/>
+  <ellipse cx="300" cy="300" rx="200" ry="70" fill="none" stroke="#906040" stroke-width="3"/>
+
+  <!-- Green paste/pachadi base -->
+  <ellipse cx="300" cy="280" rx="185" ry="58" fill="url(#oil)" opacity="0.85"/>
+  <!-- Oil shine -->
+  <ellipse cx="240" cy="268" rx="55" ry="14" fill="white" opacity="0.12"/>
+
+  <!-- Gongura leaf pieces - dark green textured paste -->
+  <path d="M180 260 Q200 248 220 262 Q240 248 260 262 Q240 270 220 270 Q200 270 180 260" fill="url(#gongura)" opacity="0.9"/>
+  <path d="M300 252 Q320 240 340 254 Q360 240 380 254 Q360 262 340 262 Q320 262 300 252" fill="#1A6618" opacity="0.85"/>
+  <path d="M220 275 Q245 265 270 278 Q295 268 320 280 Q295 288 270 285 Q245 285 220 275" fill="#228822" opacity="0.8"/>
+
+  <!-- Garlic pieces -->
+  <ellipse cx="200" cy="268" rx="12" ry="8" fill="#F5F0E0" transform="rotate(-20 200 268)"/>
+  <ellipse cx="250" cy="250" rx="11" ry="7" fill="#F0ECD8" transform="rotate(10 250 250)"/>
+  <ellipse cx="360" cy="255" rx="12" ry="8" fill="#F5F0E0" transform="rotate(-15 360 255)"/>
+  <ellipse cx="400" cy="270" rx="10" ry="7" fill="#F0ECD8" transform="rotate(20 400 270)"/>
+
+  <!-- Green chilies -->
+  <path d="M280 245 Q290 238 300 245 Q290 250 280 245" fill="#1A8010" opacity="0.9"/>
+  <path d="M330 248 Q340 241 350 248 Q340 253 330 248" fill="#1A8010" opacity="0.85"/>
+  <path d="M235 255 Q243 248 251 255 Q243 260 235 255" fill="#208818" opacity="0.9"/>
+
+  <!-- Mustard seeds -->
+  <circle cx="215" cy="260" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="290" cy="255" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="380" cy="260" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="250" cy="275" r="3" fill="#E8D820" opacity="0.8"/>
+  <circle cx="340" cy="278" r="3" fill="#E8D820" opacity="0.8"/>
+
+  <!-- Spice specks -->
+  <circle cx="195" cy="250" r="2" fill="#8B4513" opacity="0.4"/>
+  <circle cx="310" cy="248" r="2" fill="#8B4513" opacity="0.4"/>
+  <circle cx="420" cy="265" r="1.5" fill="#8B4513" opacity="0.4"/>
+  <circle cx="265" cy="280" r="1.5" fill="#F4A700" opacity="0.3"/>
+  <circle cx="355" cy="275" r="1.5" fill="#F4A700" opacity="0.3"/>
+
+  <!-- Label -->
+  <rect x="185" y="370" rx="8" width="230" height="50" fill="white" opacity="0.9"/>
+  <text x="300" y="390" font-family="serif" font-size="13" font-weight="bold" fill="#2D5016" text-anchor="middle">GONGURA</text>
+  <text x="300" y="408" font-family="sans-serif" font-size="10" fill="#5C4A2A" text-anchor="middle">Sorrel Leaves Pachadi</text>
+</svg>

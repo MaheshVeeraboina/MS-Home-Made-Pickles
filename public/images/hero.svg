@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="1000" viewBox="0 0 800 1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8F0"/>
+      <stop offset="100%" stop-color="#F5ECD8"/>
+    </linearGradient>
+    <linearGradient id="shelf" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C4A060"/>
+      <stop offset="100%" stop-color="#A07840"/>
+    </linearGradient>
+    <radialGradient id="oil1" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#F4A020"/>
+      <stop offset="100%" stop-color="#C07808"/>
+    </radialGradient>
+    <radialGradient id="oil2" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#E02020"/>
+      <stop offset="100%" stop-color="#A01010"/>
+    </radialGradient>
+    <radialGradient id="oil3" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#E8C010"/>
+      <stop offset="100%" stop-color="#B09008"/>
+    </radialGradient>
+    <radialGradient id="oil4" cx="40%" cy="35%" r="55%">
+      <stop offset="0%" stop-color="#208820"/>
+      <stop offset="100%" stop-color="#105008"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="1000" fill="url(#bg)"/>
+
+  <!-- Decorative warm glow circles -->
+  <circle cx="400" cy="400" r="300" fill="#F4A700" opacity="0.04"/>
+  <circle cx="100" cy="200" r="200" fill="#8B1A1A" opacity="0.03"/>
+  <circle cx="700" cy="800" r="180" fill="#2D5016" opacity="0.04"/>
+
+  <!-- Kitchen shelf -->
+  <rect x="40" y="380" width="720" height="25" rx="4" fill="url(#shelf)"/>
+  <rect x="40" y="380" width="720" height="7" rx="2" fill="#D4B070" opacity="0.3"/>
+
+  <!-- Large center pot - Avakaya (mango pickle) -->
+  <ellipse cx="400" cy="380" rx="110" ry="28" fill="#A06840" opacity="0.5"/>
+  <path d="M290 200 Q400 165 510 200 L510 380 Q400 410 290 380 Z" fill="#C48060"/>
+  <ellipse cx="400" cy="200" rx="110" ry="35" fill="#D49070"/>
+  <ellipse cx="400" cy="200" rx="100" ry="28" fill="url(#oil1)" opacity="0.9"/>
+  <ellipse cx="360" cy="185" rx="35" ry="10" fill="white" opacity="0.15"/>
+  <path d="M340 155 Q400 130 460 155" stroke="#8B5010" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <text x="400" y="340" font-family="serif" font-size="14" fill="#5C4A2A" text-anchor="middle" font-weight="bold">AVAKAYA</text>
+
+  <!-- Left jar - Gongura (green) -->
+  <ellipse cx="160" cy="380" rx="65" ry="18" fill="#A06840" opacity="0.4"/>
+  <rect x="95" y="260" width="130" height="120" rx="14" fill="#C48060"/>
+  <ellipse cx="160" cy="260" rx="65" ry="20" fill="#D49070"/>
+  <ellipse cx="160" cy="260" rx="58" ry="16" fill="url(#oil4)" opacity="0.9"/>
+  <ellipse cx="145" cy="250" rx="18" ry="6" fill="white" opacity="0.15"/>
+  <text x="160" y="365" font-family="serif" font-size="12" fill="#5C4A2A" text-anchor="middle" font-weight="bold">GONGURA</text>
+
+  <!-- Right jar - Garlic (golden) -->
+  <ellipse cx="640" cy="380" rx="60" ry="17" fill="#A06840" opacity="0.4"/>
+  <rect x="580" y="265" width="120" height="115" rx="12" fill="#C48060"/>
+  <ellipse cx="640" cy="265" rx="60" ry="19" fill="#D49070"/>
+  <ellipse cx="640" cy="265" rx="54" ry="15" fill="url(#oil3)" opacity="0.9"/>
+  <ellipse cx="625" cy="256" rx="17" ry="5.5" fill="white" opacity="0.15"/>
+  <text x="640" y="365" font-family="serif" font-size="12" fill="#5C4A2A" text-anchor="middle" font-weight="bold">GARLIC</text>
+
+  <!-- Small front jars (Tomato & Ginger) -->
+  <ellipse cx="280" cy="580" rx="45" ry="14" fill="#A06840" opacity="0.4"/>
+  <rect x="235" y="490" width="90" height="90" rx="10" fill="#C08060"/>
+  <ellipse cx="280" cy="490" rx="45" ry="15" fill="#D09070"/>
+  <ellipse cx="280" cy="490" rx="40" ry="12" fill="url(#oil2)" opacity="0.85"/>
+  <ellipse cx="268" cy="483" rx="12" ry="4" fill="white" opacity="0.12"/>
+  <text x="280" y="570" font-family="serif" font-size="10" fill="#5C4A2A" text-anchor="middle">TOMATO</text>
+
+  <ellipse cx="520" cy="580" rx="45" ry="14" fill="#A06840" opacity="0.4"/>
+  <rect x="475" y="490" width="90" height="90" rx="10" fill="#C08060"/>
+  <ellipse cx="520" cy="490" rx="45" ry="15" fill="#D09070"/>
+  <ellipse cx="520" cy="490" rx="40" ry="12" fill="#D4A018" opacity="0.85"/>
+  <ellipse cx="508" cy="483" rx="12" ry="4" fill="white" opacity="0.12"/>
+  <text x="520" y="570" font-family="serif" font-size="10" fill="#5C4A2A" text-anchor="middle">GINGER</text>
+
+  <!-- Spices scattered -->
+  <ellipse cx="100" cy="550" rx="18" ry="12" fill="#CC2200" opacity="0.6"/>
+  <ellipse cx="700" cy="560" rx="15" ry="10" fill="#2D5016" opacity="0.6"/>
+  <ellipse cx="400" cy="620" rx="20" ry="13" fill="#E8A820" opacity="0.6"/>
+  <ellipse cx="80" cy="700" rx="14" ry="9" fill="#E8D820" opacity="0.5"/>
+  <ellipse cx="720" cy="700" rx="14" ry="9" fill="#E8D820" opacity="0.5"/>
+
+  <!-- Mustard seeds scattered -->
+  <circle cx="130" cy="620" r="4" fill="#E8D820" opacity="0.6"/>
+  <circle cx="670" cy="630" r="4" fill="#E8D820" opacity="0.6"/>
+  <circle cx="200" cy="700" r="3.5" fill="#E8D820" opacity="0.5"/>
+  <circle cx="600" cy="700" r="3.5" fill="#E8D820" opacity="0.5"/>
+  <circle cx="350" cy="680" r="4" fill="#E8D820" opacity="0.6"/>
+  <circle cx="450" cy="680" r="4" fill="#E8D820" opacity="0.6"/>
+
+  <!-- Steam/aroma lines -->
+  <path d="M320 160 Q315 140 320 120" stroke="#A08060" stroke-width="2" fill="none" opacity="0.3" stroke-linecap="round"/>
+  <path d="M400 150 Q395 130 400 110" stroke="#A08060" stroke-width="2" fill="none" opacity="0.3" stroke-linecap="round"/>
+  <path d="M480 160 Q475 140 480 120" stroke="#A08060" stroke-width="2" fill="none" opacity="0.3" stroke-linecap="round"/>
+
+  <!-- Text -->
+  <text x="400" y="860" font-family="serif" font-size="24" fill="#8B1A1A" text-anchor="middle" font-weight="bold">Traditional Telugu Pickles</text>
+  <text x="400" y="895" font-family="sans-serif" font-size="14" fill="#5C4A2A" text-anchor="middle">Handcrafted with Love | No Preservatives</text>
+
+  <!-- Stars -->
+  <text x="300" y="940" font-size="20" fill="#F4A700" text-anchor="middle">★★★★★</text>
+  <text x="400" y="960" font-family="sans-serif" font-size="13" fill="#5C4A2A" text-anchor="middle">4.8 out of 5 · 200+ Happy Families</text>
+</svg>

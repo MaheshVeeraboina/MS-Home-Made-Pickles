@@ -1,0 +1,125 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #8B1A1A;
+  --color-secondary: #F4A700;
+  --color-accent: #2D5016;
+  --color-brand-bg: #FDF6EC;
+  --color-surface: #FFFFFF;
+  --color-text-primary: #1C1C1C;
+  --color-text-secondary: #5C4A2A;
+  --color-cta: #25D366;
+  --color-cta-hover: #1DA851;
+
+  --font-heading: 'DM Serif Display', serif;
+  --font-body: 'Poppins', sans-serif;
+  --font-telugu: 'Noto Serif Telugu', serif;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg text-text-primary antialiased;
+    font-family: var(--font-body);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+  }
+
+  section {
+    scroll-margin-top: 5rem;
+  }
+
+  * {
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+/* Custom utility classes */
+.font-body {
+  font-family: var(--font-body);
+}
+
+.font-heading {
+  font-family: var(--font-heading);
+}
+
+.bg-brand-bg {
+  background-color: var(--color-brand-bg);
+}
+
+.bg-surface {
+  background-color: var(--color-surface);
+}
+
+.bg-primary {
+  background-color: var(--color-primary);
+}
+
+.bg-secondary {
+  background-color: var(--color-secondary);
+}
+
+.bg-accent {
+  background-color: var(--color-accent);
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-secondary {
+  color: var(--color-secondary);
+}
+
+.text-accent {
+  color: var(--color-accent);
+}
+
+.text-brand-bg {
+  color: var(--color-brand-bg);
+}
+
+.text-text-primary {
+  color: var(--color-text-primary);
+}
+
+.text-text-secondary {
+  color: var(--color-text-secondary);
+}
+
+.border-primary {
+  border-color: var(--color-primary);
+}
+
+.border-secondary {
+  border-color: var(--color-secondary);
+}
+
+.border-accent {
+  border-color: var(--color-accent);
+}
+
+.border-brand-bg {
+  border-color: var(--color-brand-bg);
+}
+
+/* Hide scrollbar for horizontal scroll sections */
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth anchor scrolling offset for sticky header */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Selection color */
+::selection {
+  background-color: rgba(244, 167, 0, 0.25);
+  color: #1C1C1C;
+}

@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFF8F0"/>
+      <stop offset="100%" stop-color="#FDF0E0"/>
+    </linearGradient>
+    <linearGradient id="wrap" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#C4A060"/>
+      <stop offset="50%" stop-color="#D4B070"/>
+      <stop offset="100%" stop-color="#C4A060"/>
+    </linearGradient>
+    <radialGradient id="ribbon1" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#E82020"/>
+      <stop offset="100%" stop-color="#C01010"/>
+    </radialGradient>
+    <radialGradient id="ribbon2" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#2088CC"/>
+      <stop offset="100%" stop-color="#1068A0"/>
+    </radialGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="60" cy="80" r="120" fill="#F4A700" opacity="0.05"/>
+  <circle cx="740" cy="520" r="140" fill="#8B1A1A" opacity="0.04"/>
+  <circle cx="700" cy="100" r="80" fill="#2D5016" opacity="0.05"/>
+
+  <!-- Gift box base -->
+  <rect x="150" y="280" width="500" height="200" rx="12" fill="#D4A868"/>
+  <rect x="150" y="280" width="500" height="200" rx="12" fill="none" stroke="#B08848" stroke-width="3"/>
+  <!-- Box lid -->
+  <rect x="135" y="240" width="530" height="60" rx="10" fill="#C49858"/>
+  <rect x="135" y="240" width="530" height="60" rx="10" fill="none" stroke="#A47838" stroke-width="2"/>
+  <!-- Ribbon vertical -->
+  <rect x="375" y="240" width="50" height="240" fill="url(#wrap)"/>
+  <!-- Ribbon horizontal -->
+  <rect x="150" y="270" width="500" height="50" fill="url(#wrap)"/>
+  <!-- Bow center -->
+  <circle cx="400" cy="255" r="28" fill="url(#wrap)" stroke="#A47838" stroke-width="2"/>
+  <!-- Bow loops -->
+  <ellipse cx="345" cy="245" rx="55" ry="35" fill="url(#wrap)" transform="rotate(-30 345 245)"/>
+  <ellipse cx="455" cy="245" rx="55" ry="35" fill="url(#wrap)" transform="rotate(30 455 245)"/>
+  <ellipse cx="345" cy="245" rx="40" ry="25" fill="#C4A060" transform="rotate(-30 345 245)"/>
+  <ellipse cx="455" cy="245" rx="40" ry="25" fill="#C4A060" transform="rotate(30 455 245)"/>
+
+  <!-- Small jars peeking out from box -->
+  <!-- Jar 1 -->
+  <ellipse cx="230" cy="275" rx="35" ry="12" fill="#C88020" opacity="0.6"/>
+  <rect x="195" y="240" width="70" height="35" rx="8" fill="#8B6838"/>
+  <ellipse cx="230" cy="240" rx="35" ry="10" fill="#A07840"/>
+  <rect x="200" y="230" width="60" height="14" rx="5" fill="#8B1A1A" opacity="0.7"/>
+  <!-- Jar 2 -->
+  <ellipse cx="340" cy="275" rx="32" ry="11" fill="#E8A010" opacity="0.6"/>
+  <rect x="308" y="242" width="64" height="33" rx="7" fill="#907850"/>
+  <ellipse cx="340" cy="242" rx="32" ry="9" fill="#A08060"/>
+  <rect x="313" y="233" width="54" height="12" rx="4" fill="#2D5016" opacity="0.7"/>
+  <!-- Jar 3 -->
+  <ellipse cx="460" cy="275" rx="30" ry="10" fill="#C88020" opacity="0.6"/>
+  <rect x="430" y="244" width="60" height="31" rx="6" fill="#907850"/>
+  <ellipse cx="460" cy="244" rx="30" ry="8" fill="#A08060"/>
+  <rect x="435" y="236" width="50" height="11" rx="4" fill="#8B1A1A" opacity="0.7"/>
+  <!-- Jar 4 -->
+  <ellipse cx="560" cy="275" rx="28" ry="9" fill="#D4A020" opacity="0.6"/>
+  <rect x="532" y="245" width="56" height="30" rx="6" fill="#907850"/>
+  <ellipse cx="560" cy="245" rx="28" ry="8" fill="#A08060"/>
+  <rect x="537" y="238" width="46" height="10" rx="3" fill="#2D5016" opacity="0.7"/>
+
+  <!-- Decorative flowers on wrap -->
+  <circle cx="290" cy="340" r="8" fill="#CC2200" opacity="0.5"/>
+  <circle cx="290" cy="340" r="4" fill="#F4A700"/>
+  <circle cx="510" cy="340" r="8" fill="#CC2200" opacity="0.5"/>
+  <circle cx="510" cy="340" r="4" fill="#F4A700"/>
+  <circle cx="340" cy="400" r="7" fill="#208820" opacity="0.5"/>
+  <circle cx="340" cy="400" r="3" fill="#F4A700"/>
+  <circle cx="470" cy="420" r="7" fill="#208820" opacity="0.5"/>
+  <circle cx="470" cy="420" r="3" fill="#F4A700"/>
+
+  <!-- Gold tags -->
+  <rect x="80" y="360" width="90" height="50" rx="6" fill="white" opacity="0.9"/>
+  <rect x="80" y="360" width="90" height="50" rx="6" fill="none" stroke="#F4A700" stroke-width="1.5"/>
+  <circle cx="125" cy="360" r="5" fill="#F4A700"/>
+  <text x="125" y="382" font-family="serif" font-size="11" fill="#8B1A1A" text-anchor="middle" font-weight="bold">GIFT</text>
+  <text x="125" y="398" font-family="sans-serif" font-size="9" fill="#5C4A2A" text-anchor="middle">READY</text>
+
+  <rect x="620" y="390" width="90" height="50" rx="6" fill="white" opacity="0.9"/>
+  <rect x="620" y="390" width="90" height="50" rx="6" fill="none" stroke="#F4A700" stroke-width="1.5"/>
+  <circle cx="665" cy="390" r="5" fill="#F4A700"/>
+  <text x="665" y="412" font-family="serif" font-size="11" fill="#2D5016" text-anchor="middle" font-weight="bold">FRESH</text>
+  <text x="665" y="428" font-family="sans-serif" font-size="9" fill="#5C4A2A" text-anchor="middle">MADE</text>
+
+  <!-- Text -->
+  <text x="400" y="520" font-family="serif" font-size="22" fill="#8B1A1A" text-anchor="middle" font-weight="bold">Festival Gift Hamper</text>
+  <text x="400" y="548" font-family="sans-serif" font-size="14" fill="#5C4A2A" text-anchor="middle">Premium Pickle Collection</text>
+</svg>

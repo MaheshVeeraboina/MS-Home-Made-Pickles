@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="450" viewBox="0 0 600 450">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFFDF8"/>
+      <stop offset="100%" stop-color="#FFF8E8"/>
+    </linearGradient>
+    <linearGradient id="oil" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C8A020"/>
+      <stop offset="100%" stop-color="#A08010"/>
+    </linearGradient>
+    <linearGradient id="ginger" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F5E8C0"/>
+      <stop offset="50%" stop-color="#E8D0A0"/>
+      <stop offset="100%" stop-color="#D4B880"/>
+    </linearGradient>
+    <linearGradient id="tamarind" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8B2010"/>
+      <stop offset="100%" stop-color="#5C1008"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" fill="url(#bg)"/>
+  <circle cx="50" cy="50" r="80" fill="#F4A700" opacity="0.06"/>
+  <circle cx="550" cy="400" r="100" fill="#8B1A1A" opacity="0.04"/>
+
+  <!-- Bowl -->
+  <ellipse cx="300" cy="340" rx="200" ry="60" fill="#B87050" opacity="0.3"/>
+  <ellipse cx="300" cy="300" rx="200" ry="70" fill="#C08060"/>
+  <ellipse cx="300" cy="300" rx="200" ry="70" fill="none" stroke="#A06040" stroke-width="3"/>
+
+  <!-- Golden oil base -->
+  <ellipse cx="300" cy="278" rx="185" ry="55" fill="url(#oil)" opacity="0.8"/>
+  <ellipse cx="240" cy="265" rx="55" ry="12" fill="white" opacity="0.12"/>
+
+  <!-- Ginger slices - pale yellow-beige strips -->
+  <rect x="175" y="258" width="45" height="18" rx="9" fill="url(#ginger)" transform="rotate(-20 200 268)"/>
+  <rect x="220" y="248" width="42" height="16" rx="8" fill="#E8D0A8" transform="rotate(5 240 256)"/>
+  <rect x="268" y="245" width="44" height="17" rx="8.5" fill="url(#ginger)" transform="rotate(-10 290 254)"/>
+  <rect x="320" y="248" width="42" height="16" rx="8" fill="#E0C898" transform="rotate(15 340 256)"/>
+  <rect x="368" y="258" width="45" height="18" rx="9" fill="url(#ginger)" transform="rotate(-15 390 268)"/>
+  <rect x="190" y="285" width="40" height="15" rx="7.5" fill="#E0C898" transform="rotate(-25 210 292)"/>
+  <rect x="280" y="288" width="43" height="16" rx="8" fill="url(#ginger)" transform="rotate(8 302 296)"/>
+  <rect x="345" y="286" width="40" height="15" rx="7.5" fill="#E0C898" transform="rotate(-18 365 293)"/>
+
+  <!-- Ginger fibrous texture lines -->
+  <path d="M180 262 Q190 260 200 262" stroke="#C4A8680" stroke-width="0.8" fill="none" opacity="0.4"/>
+  <path d="M270 250 Q280 248 290 250" stroke="#C4A868" stroke-width="0.8" fill="none" opacity="0.4"/>
+  <path d="M325 252 Q335 250 345 252" stroke="#C4A868" stroke-width="0.8" fill="none" opacity="0.4"/>
+
+  <!-- Tamarind dark chunks -->
+  <ellipse cx="250" cy="275" rx="18" ry="12" fill="url(#tamarind)" opacity="0.7" transform="rotate(10 250 275)"/>
+  <ellipse cx="340" cy="275" rx="16" ry="10" fill="#7A1808" opacity="0.65" transform="rotate(-15 340 275)"/>
+  <ellipse cx="295" cy="290" rx="15" ry="10" fill="url(#tamarind)" opacity="0.6" transform="rotate(5 295 290)"/>
+
+  <!-- Red chilies -->
+  <path d="M200 250 Q212 242 224 250 Q212 256 200 250" fill="#CC2200" opacity="0.85"/>
+  <path d="M380 248 Q392 240 404 248 Q392 255 380 248" fill="#CC2200" opacity="0.85"/>
+  <path d="M285 238 Q295 230 305 238 Q295 244 285 238" fill="#DD3311" opacity="0.9"/>
+
+  <!-- Mustard seeds -->
+  <circle cx="210" cy="272" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="275" cy="268" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="355" cy="272" r="4" fill="#E8D820" opacity="0.9"/>
+  <circle cx="230" cy="298" r="3" fill="#E8D820" opacity="0.8"/>
+  <circle cx="320" cy="296" r="3" fill="#E8D820" opacity="0.8"/>
+
+  <!-- Cumin seeds -->
+  <ellipse cx="195" cy="280" rx="6" ry="2.5" fill="#8B6010" opacity="0.5" transform="rotate(-20 195 280)"/>
+  <ellipse cx="305" cy="278" rx="6" ry="2.5" fill="#8B6010" opacity="0.5" transform="rotate(15 305 278)"/>
+  <ellipse cx="375" cy="282" rx="6" ry="2.5" fill="#8B6010" opacity="0.5" transform="rotate(-10 375 282)"/>
+
+  <!-- Spice specks -->
+  <circle cx="235" cy="265" r="2" fill="#8B4513" opacity="0.4"/>
+  <circle cx="310" cy="262" r="2" fill="#8B4513" opacity="0.4"/>
+  <circle cx="390" cy="268" r="2" fill="#8B4513" opacity="0.4"/>
+
+  <!-- Label -->
+  <rect x="185" y="370" rx="8" width="230" height="50" fill="white" opacity="0.9"/>
+  <text x="300" y="390" font-family="serif" font-size="13" font-weight="bold" fill="#8B1A1A" text-anchor="middle">GINGER</text>
+  <text x="300" y="408" font-family="sans-serif" font-size="10" fill="#5C4A2A" text-anchor="middle">Allam Pachadi</text>
+</svg>
