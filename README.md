@@ -1,4 +1,4 @@
-# My Village Home Foods 🏺
+# Siri Sri Priya Pickles 🏺
 
 A premium, modern web platform for authentic, homemade Indian pickles and traditional foods.
 
@@ -25,7 +25,7 @@ A premium, modern web platform for authentic, homemade Indian pickles and tradit
 
 1. **Clone the repository**:
    ```bash
-   git clone https://github.com/MaheshVeeraboina/My-Village-Home-Foods.git
+   git clone https://github.com/MaheshVeeraboina/Siri-sri-priya-Pickles.git
    ```
 
 2. **Install dependencies**:
