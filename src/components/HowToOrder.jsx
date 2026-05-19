@@ -22,7 +22,7 @@ const steps = [
   {
     number: '03',
     title: 'Fresh to Your Door',
-    description: 'Delivered across Hyderabad & Secunderabad within 1–2 days. Pay on delivery available.',
+    description: 'Delivered across Karimnagar & surrounding areas within 1–2 days. Pay on delivery available.',
     photo: '/images/step-delivery.png',
     borderColor: '#4A90D9',
   },

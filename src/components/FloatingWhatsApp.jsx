@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import WhatsAppIcon from './WhatsAppIcon';
 
-const PHONE = '919704942983';
+const PHONE = '918309358319';
 const whatsappUrl = `https://wa.me/${PHONE}?text=Hi!%20I%20found%20your%20website%20and%20want%20to%20know%20more%20about%20your%20pickles.`;
 
 export default function FloatingWhatsApp() {
@@ -17,7 +17,7 @@ export default function FloatingWhatsApp() {
             : 'opacity-0 translate-y-2 pointer-events-none'
         }`}
       >
-        <span className="block font-bold text-[#25D366] text-base mb-0.5">Siri Sri Priya Pickles</span>
+        <span className="block font-bold text-[#25D366] text-base mb-0.5">M.S Homemade Pickles</span>
         <span className="text-xs text-[#5C4A2A]/70">Typically replies instantly</span>
         {/* Arrow */}
         <div className="absolute bottom-0 right-8 translate-y-1/2 rotate-45 w-3 h-3 bg-white border-b border-r border-gray-100" />

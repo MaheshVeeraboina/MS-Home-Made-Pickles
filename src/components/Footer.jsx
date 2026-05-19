@@ -1,8 +1,8 @@
 import { MapPin, Phone, ExternalLink } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
 
-const PHONE = '919704942983';
-const DISPLAY_PHONE = '097049 42983';
+const PHONE = '918309358319';
+const DISPLAY_PHONE = '83093 58319';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
@@ -28,24 +28,24 @@ export default function Footer() {
           {/* Brand Column */}
           <div className="lg:col-span-1">
             <div className="flex items-center gap-3 mb-6">
-              <div className="w-10 h-10 rounded-xl bg-gradient-to-br from-[#8B1A1A] to-[#6B1010] flex items-center justify-center shadow-lg shadow-black/20">
-                <span className="text-white text-lg">🏺</span>
+              <div className="w-12 h-12 rounded-full overflow-hidden bg-black flex items-center justify-center shadow-lg shadow-black/20 border-2 border-[#F4A700]">
+                <img src="/images/logo.svg" alt="MS Pickles Logo" className="w-full h-full object-cover p-1" />
               </div>
               <div>
-                <span className="block font-serif font-bold text-lg text-white leading-none">Siri Sri Priya</span>
-                <span className="text-[10px] text-white/40 font-semibold tracking-[0.2em] uppercase mt-1 block">Pickles & Foods</span>
+                <span className="block font-serif font-bold text-lg text-white leading-none">M.S Homemade</span>
+                <span className="text-[10px] text-white/40 font-semibold tracking-[0.2em] uppercase mt-1 block">Pickles & Spices</span>
               </div>
             </div>
             <p className="text-white/50 text-sm leading-relaxed mb-8 max-w-xs">
-              Handcrafting the finest non-veg and veg pickles in Hyderabad using traditional family recipes passed down through generations.
+              Handcrafting the finest non-veg and veg pickles in Karimnagar using traditional family recipes passed down through generations.
             </p>
             <div className="flex gap-4">
               <a href={whatsappUrl} target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#25D366] hover:text-white transition-all duration-300">
                 <WhatsAppIcon size={18} className="fill-current" />
               </a>
-              <div className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-[#8B1A1A] transition-all duration-300 cursor-pointer">
-                <ExternalLink size={16} />
-              </div>
+              <a href="https://www.instagram.com/ms_homemade_pickles/" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-gradient-to-br hover:from-[#f09433] hover:via-[#e6683c] hover:to-[#dc2743] hover:text-white transition-all duration-300 cursor-pointer">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+              </a>
             </div>
           </div>
 
@@ -74,8 +74,8 @@ export default function Footer() {
                     <MapPin size={20} />
                   </div>
                   <p className="text-white/50 text-sm leading-relaxed">
-                    Sri Rama Colony, Kavuri Hills, Madhapur,<br />
-                    Hyderabad, Telangana 500081
+                    6-1-30, opposite Vk Residency, Ashoknagar,<br />
+                    Karimnagar, Telangana 505001
                   </p>
                 </div>
                 <div className="flex gap-4">
@@ -108,10 +108,10 @@ export default function Footer() {
         {/* Bottom Bar */}
         <div className="mt-20 pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4">
           <p className="text-white/30 text-xs">
-            © {currentYear} Siri Sri Priya Pickles. All rights reserved.
+            © {currentYear} M.S Homemade Pickles. All rights reserved.
           </p>
           <p className="text-white/30 text-[10px] uppercase tracking-[0.2em] font-bold">
-            Handcrafted with ❤️ in Hyderabad
+            Handcrafted with ❤️ in Karimnagar
           </p>
         </div>
       </div>

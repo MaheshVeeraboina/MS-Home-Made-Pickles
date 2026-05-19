@@ -1,7 +1,7 @@
 import { MapPin, Clock, ExternalLink } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
 
-const PHONE = '919704942983';
+const PHONE = '918309358319';
 const whatsappUrl = `https://wa.me/${PHONE}?text=Hi!%20I%20want%20to%20order%20pickles`;
 
 export default function Contact() {
@@ -22,8 +22,8 @@ export default function Contact() {
                   <div>
                     <h3 className="text-lg font-bold text-[#1C1C1C] mb-2">Our Location</h3>
                     <p className="text-[#5C4A2A]/70 leading-relaxed">
-                      Sri Rama Colony, Kavuri Hills, Madhapur,<br />
-                      Hyderabad, Telangana 500081
+                      6-1-30, opposite Vk Residency, Ashoknagar,<br />
+                      Karimnagar, Telangana 505001
                     </p>
                   </div>
                 </div>
@@ -74,13 +74,13 @@ export default function Contact() {
             {/* Map */}
             <div className="h-[400px] lg:h-auto min-h-[400px] relative">
               <iframe
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60902.242559620856!2d78.31791564863279!3d17.441030300000005!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb912f084acb19%3A0x4d5f696aa0712b2b!2sSiri%20Sri%20Priya%20Pickles!5e0!3m2!1sen!2sin!4v1777266768898!5m2!1sen!2sin"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3785.0451820148764!2d79.13810227496079!3d18.43625758264099!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bccd9ca21b998b1%3A0x7b835e8de9837f0f!2sMS%20HOMEMADE_PICKLES!5e0!3m2!1sen!2sin!4v1778994670979!5m2!1sen!2sin"
                 className="absolute inset-0 w-full h-full"
                 style={{ border: 0 }}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="strict-origin-when-cross-origin"
-                title="Siri Sri Priya Pickles location on Google Maps — Madhapur, Hyderabad"
+                title="M.S Homemade Pickles location on Google Maps — Ashoknagar, Karimnagar"
               ></iframe>
             </div>
           </div>

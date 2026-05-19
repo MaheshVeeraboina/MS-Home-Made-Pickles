@@ -13,7 +13,7 @@ const faqs = [
   },
   {
     question: 'Which areas do you deliver to?',
-    answer: 'We deliver across Madhapur, Jubilee Hills, Gachibowli, Kondapur, and most areas of Hyderabad — Secunderabad, Banjara Hills, and beyond. Message us with your location and we\'ll confirm delivery availability.',
+    answer: 'We deliver across Karimnagar, Ashoknagar, Mankammathota, Jyothinagar, and surrounding areas. We also ship across Telangana and India. Message us with your location and we\'ll confirm delivery availability.',
   },
   {
     question: 'Can I order in bulk or for my restaurant?',
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     question: 'Do you offer cash on delivery?',
-    answer: 'Yes for local orders within Hyderabad. UPI (Google Pay, PhonePe, Paytm) is accepted for all orders. Online payment confirmation is required for orders outside our immediate delivery zone.',
+    answer: 'Yes for local orders within Karimnagar. UPI (Google Pay, PhonePe, Paytm) is accepted for all orders. Online payment confirmation is required for orders outside our immediate delivery zone.',
   },
   {
     question: 'Are you available on Zomato or Magicpin?',

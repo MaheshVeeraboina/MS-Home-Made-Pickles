@@ -7,7 +7,7 @@ const items = [
   '✦',
   '🧄  Fresh Spices & Garlic',
   '✦',
-  '📦  Delivered Across Hyderabad',
+  '📦  Delivered Across Karimnagar & Telangana',
   '✦',
   '⭐  4.8 Google Rating',
   '✦',

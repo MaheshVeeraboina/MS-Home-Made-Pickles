@@ -2,7 +2,7 @@ import { motion } from 'framer-motion';
 import { Star, Shield, Leaf, Truck } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
 
-const PHONE = '919704942983';
+const PHONE = '918309358319';
 
 const heroImage = {
   src: '/images/hero.png',
@@ -43,7 +43,7 @@ export default function Hero() {
                 ))}
               </div>
               <span className="text-[10px] font-bold text-[#5C4A2A] uppercase tracking-wider">
-                97+ Happy Families in Hyderabad
+                200+ Happy Families in Karimnagar
               </span>
             </motion.div>
 
@@ -52,7 +52,7 @@ export default function Hero() {
             </h1>
             
             <p className="text-lg md:text-xl text-[#5C4A2A]/70 leading-relaxed mb-10 max-w-xl mx-auto lg:mx-0 font-medium">
-              Siri Sri Priya Pickles brings you the bold, spicy flavors of traditional homemade non-veg specialties like Chicken, Mutton, and Prawns. Made with zero preservatives and 100% love.
+              M.S Homemade Pickles brings you the bold, spicy flavors of traditional homemade non-veg specialties like Chicken, Mutton, and Prawns. Add a tasty punch to your meals with our Telangana spices — zero preservatives, 100% love.
             </p>
 
             <div className="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">

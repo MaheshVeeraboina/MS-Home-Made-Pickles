@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="100%" height="100%">
+  <!-- Definitions for gradients -->
+  <defs>
+    <!-- Outer Gold Ring Gradient -->
+    <linearGradient id="goldGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F4A700" />
+      <stop offset="50%" stop-color="#FFDF73" />
+      <stop offset="100%" stop-color="#B87B00" />
+    </linearGradient>
+    
+    <!-- Text Gold Gradient -->
+    <linearGradient id="textGold" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#EAA62D" />
+      <stop offset="50%" stop-color="#FFDD80" />
+      <stop offset="100%" stop-color="#D48A1B" />
+    </linearGradient>
+
+    <!-- Text path for "HOME MADE" -->
+    <path id="topCurve" d="M 40,100 A 60,60 0 0,1 160,100" />
+    <!-- Text path for "PICKLES" -->
+    <path id="bottomCurve" d="M 160,105 A 60,60 0 0,1 40,105" />
+  </defs>
+
+  <!-- Background Black Circle -->
+  <circle cx="100" cy="100" r="95" fill="#0A0A0A" />
+
+  <!-- Outer Gold Ring -->
+  <circle cx="100" cy="100" r="90" fill="none" stroke="url(#goldGradient)" stroke-width="4" />
+  
+  <!-- Inner Gold Ring -->
+  <circle cx="100" cy="100" r="65" fill="none" stroke="url(#goldGradient)" stroke-width="1.5" stroke-dasharray="4 2" />
+
+  <!-- Center "MS" -->
+  <text x="100" y="115" 
+        font-family="Georgia, serif" 
+        font-size="48" 
+        font-weight="bold" 
+        text-anchor="middle" 
+        fill="url(#textGold)"
+        letter-spacing="2">MS</text>
+
+  <!-- Arched Text "HOME MADE" -->
+  <text font-family="Georgia, serif" font-size="14" font-weight="bold" fill="url(#textGold)" letter-spacing="4">
+    <textPath href="#topCurve" startOffset="50%" text-anchor="middle">HOME MADE</textPath>
+  </text>
+
+  <!-- Arched Text "PICKLES" -->
+  <text font-family="Georgia, serif" font-size="14" font-weight="bold" fill="url(#textGold)" letter-spacing="4">
+    <textPath href="#bottomCurve" startOffset="50%" text-anchor="middle">PICKLES</textPath>
+  </text>
+
+  <!-- Top Chef Hat & Spatula Icon (Minimalist representation) -->
+  <g transform="translate(100, 35) scale(0.6)">
+    <!-- Chef Hat -->
+    <path d="M-15,0 C-25,-5 -20,-20 -10,-20 C-5,-30 5,-30 10,-20 C20,-20 25,-5 15,0 L12,10 L-12,10 Z" fill="none" stroke="url(#textGold)" stroke-width="2"/>
+    <!-- Spatulas -->
+    <line x1="-20" y1="25" x2="20" y2="-5" stroke="url(#textGold)" stroke-width="2" />
+    <line x1="20" y1="25" x2="-20" y2="-5" stroke="url(#textGold)" stroke-width="2" />
+    <rect x="-24" y="23" width="8" height="6" fill="url(#textGold)" transform="rotate(-35 -20 25)" />
+    <rect x="16" y="23" width="8" height="6" fill="url(#textGold)" transform="rotate(35 20 25)" />
+  </g>
+
+  <!-- Decorative flourishes left/right -->
+  <path d="M 25,100 Q 35,90 25,80 Q 15,90 25,100" fill="url(#textGold)" />
+  <path d="M 175,100 Q 185,90 175,80 Q 165,90 175,100" fill="url(#textGold)" />
+</svg>

@@ -3,7 +3,7 @@ import { motion } from 'framer-motion';
 import { Star, ChevronLeft, ChevronRight } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
 
-const PHONE = '919704942983';
+const PHONE = '918309358319';
 
 const reviews = [
   {

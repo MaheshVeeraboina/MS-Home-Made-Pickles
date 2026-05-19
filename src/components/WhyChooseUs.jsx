@@ -23,7 +23,7 @@ const features = [
   },
   {
     title: '4.8★ Real Reviews',
-    description: 'Our rating comes from real families in Hyderabad — not incentivised reviews. Over 200 repeat customers.',
+    description: 'Our rating comes from real families in Karimnagar — not incentivised reviews. Over 200 repeat customers.',
     photo: '/images/why-reviews.png',
   },
 ];
@@ -64,7 +64,7 @@ export default function WhyChooseUs() {
             Why Families Trust Us
           </h2>
           <p className="text-[#5C4A2A]/70 text-lg">
-            There are many pickle sellers. Here's why 200+ Hyderabad families keep coming back.
+            There are many pickle sellers. Here's why 200+ Karimnagar families keep coming back.
           </p>
         </motion.div>
 

@@ -2,7 +2,7 @@ import { useState, useEffect, useRef } from 'react';
 import { Menu, X, ChevronRight } from 'lucide-react';
 import WhatsAppIcon from './WhatsAppIcon';
 
-const PHONE = '919704942983';
+const PHONE = '918309358319';
 
 const whatsappUrl = `https://wa.me/${PHONE}?text=Hi!%20I%20want%20to%20order%20pickles`;
 
@@ -85,15 +85,15 @@ export default function Navbar() {
               className="flex items-center gap-3 group"
             >
               <div className="relative">
-                <div className="w-10 h-10 md:w-11 md:h-11 rounded-xl bg-gradient-to-br from-[#8B1A1A] to-[#6B1010] flex items-center justify-center shadow-lg shadow-[#8B1A1A]/20 group-hover:shadow-[#8B1A1A]/40 group-hover:scale-105 transition-all duration-500">
-                  <span className="text-white text-lg md:text-xl">🏺</span>
+                <div className="w-12 h-12 md:w-14 md:h-14 rounded-full overflow-hidden bg-black flex items-center justify-center group-hover:scale-105 transition-all duration-500 shadow-xl shadow-black/20 border-2 border-[#F4A700]">
+                  <img src="/images/logo.svg" alt="MS Pickles Logo" className="w-full h-full object-cover p-1" />
                 </div>
                 {/* Glow effect */}
-                <div className="absolute inset-0 rounded-xl bg-[#F4A700]/20 blur-lg opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10 scale-150" />
+                <div className="absolute inset-0 rounded-full bg-[#F4A700]/30 blur-xl opacity-0 group-hover:opacity-100 transition-opacity duration-500 -z-10 scale-125" />
               </div>
               <div className="hidden sm:block">
                 <span className="font-serif font-bold text-lg text-[#8B1A1A] leading-none tracking-tight block">
-                  Siri Sri Priya
+                  M.S Homemade
                 </span>
                 <span className="text-[10px] text-[#5C4A2A]/70 font-semibold tracking-[0.2em] uppercase block mt-0.5">
                   Authentic Pickles & Foods
@@ -187,9 +187,14 @@ export default function Navbar() {
               backgroundImage: `url("data:image/svg+xml,%3Csvg width='20' height='20' viewBox='0 0 20 20' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23F4A700' fill-opacity='1'%3E%3Ccircle cx='3' cy='3' r='1.5'/%3E%3C/g%3E%3C/svg%3E")`,
             }} />
             <div className="relative z-10 flex items-center justify-between">
-              <div>
-                <span className="font-serif font-bold text-white text-lg block">Siri Sri Priya</span>
-                <span className="text-[10px] text-white/60 font-semibold tracking-[0.2em] uppercase">Authentic Pickles</span>
+              <div className="flex items-center gap-3">
+                <div className="w-10 h-10 rounded-full overflow-hidden bg-black flex items-center justify-center shadow-lg shadow-black/20 border-2 border-[#F4A700]">
+                  <img src="/images/logo.svg" alt="MS Pickles Logo" className="w-full h-full object-cover p-0.5" />
+                </div>
+                <div>
+                  <span className="font-serif font-bold text-white text-lg block">M.S Homemade</span>
+                  <span className="text-[10px] text-white/60 font-semibold tracking-[0.2em] uppercase">Pickles & Spices</span>
+                </div>
               </div>
               <button
                 onClick={() => setMenuOpen(false)}
@@ -240,7 +245,7 @@ export default function Navbar() {
               Order on WhatsApp
             </a>
             <p className="text-center text-xs text-[#5C4A2A]/40 mt-3">
-              Madhapur, Hyderabad · Home Made
+              Karimnagar, Telangana · Home Made
             </p>
           </div>
         </div>

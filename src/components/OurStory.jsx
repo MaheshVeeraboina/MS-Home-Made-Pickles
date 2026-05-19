@@ -1,7 +1,7 @@
 import { motion } from 'framer-motion';
 import { Quote } from 'lucide-react';
 
-const PHONE = '919704942983';
+const PHONE = '918309358319';
 
 const storyImage = {
   src: '/images/kitchen.png',
@@ -84,7 +84,7 @@ export default function OurStory() {
             </h2>
             <div className="space-y-6 text-lg text-[#5C4A2A]/70 leading-relaxed font-medium">
               <p>
-                At Siri Sri Priya Pickles, we believe that the best flavors come from patience, tradition, and authentic ingredients. What started in our home kitchen in Hyderabad has grown into a beloved brand for families who miss the real taste of homemade pickles.
+                At M.S Homemade Pickles, we believe that the best flavors come from patience, tradition, and authentic ingredients. What started in our home kitchen in Karimnagar has grown into a beloved brand for families who miss the real taste of homemade pickles.
               </p>
               <p>
                 We specialize in authentic non-veg specialties like Chicken, Mutton, and Prawns, along with classic veg favorites. Every jar is prepared with sun-dried spices, hand-cut ingredients, and premium oil — just like our grandmothers used to make.
@@ -97,7 +97,7 @@ export default function OurStory() {
               <p className="text-[#1C1C1C] font-serif italic text-xl mb-4 leading-relaxed">
                 "We don't just sell pickles; we share the warmth and tradition of an authentic Indian home. No chemicals, no shortcuts — just pure taste."
               </p>
-              <p className="text-sm font-bold text-[#8B1A1A]">— Founder, Siri Sri Priya Pickles</p>
+              <p className="text-sm font-bold text-[#8B1A1A]">— Founder, M.S Homemade Pickles</p>
             </div>
           </motion.div>
         </div>
